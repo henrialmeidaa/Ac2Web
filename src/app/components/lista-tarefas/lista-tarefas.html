@@ -1,0 +1,27 @@
+<div class="container">
+  <h2>Lista de Tarefas</h2>
+
+  <div class="contadores">
+    <span>Total: {{contadores.total}}</span>
+    <span>Concluídas: {{contadores.concluidas}}</span>
+    <span>Pendentes: {{contadores.pendentes}}</span>
+  </div>
+
+  <div *ngIf="tarefas.length === 0" class="mensagem-vazia">
+    Nenhuma tarefa cadastrada
+  </div>
+
+  <div *ngFor="let tarefa of tarefas" class="tarefa-item" [class.concluida]="tarefa.concluida">
+    <div class="tarefa-info">
+      <h3 [class.sublinhada]="tarefa.concluida">{{tarefa.titulo}}</h3>
+      <p>{{tarefa.descricao}}</p>
+      <small *ngIf="tarefa.prazo">Prazo: {{tarefa.prazo}}</small>
+    </div>
+    <div class="acoes">
+      <button class="btn-concluir" (click)="concluir(tarefa.id)" *ngIf="!tarefa.concluida">Concluir</button>
+      <button class="btn-remover" (click)="remover(tarefa.id)">Remover</button>
+    </div>
+  </div>
+
+  <a routerLink="/">Voltar ao Cadastro</a>
+</div>

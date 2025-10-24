@@ -1,0 +1,144 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.contadores {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-radius: 10px;
+  border: 2px solid #667eea30;
+}
+
+.contadores span {
+  font-weight: 600;
+  color: #555;
+  font-size: 15px;
+}
+
+.mensagem-vazia {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  font-size: 16px;
+}
+
+.tarefa-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  color: white;
+  box-shadow: 0 3px 10px rgba(33, 150, 243, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarefa-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(33, 150, 243, 0.4);
+}
+
+.tarefa-item.concluida {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  color: #666;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tarefa-item.concluida:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.tarefa-info {
+  flex: 1;
+}
+
+.tarefa-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.tarefa-info h3.sublinhada {
+  text-decoration: underline;
+}
+
+.tarefa-info p {
+  margin: 0 0 5px 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.tarefa-info small {
+  color: inherit;
+  opacity: 0.75;
+  font-size: 13px;
+}
+
+.acoes {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-concluir {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-concluir:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+.btn-remover {
+  padding: 10px 20px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-remover:hover {
+  background-color: #da190b;
+  transform: translateY(-2px);
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #764ba2;
+}

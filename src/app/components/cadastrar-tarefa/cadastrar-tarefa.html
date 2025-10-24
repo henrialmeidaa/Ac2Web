@@ -1,0 +1,24 @@
+<div class="container">
+  <h2>Cadastrar Tarefa</h2>
+
+  <form (ngSubmit)="cadastrar()">
+    <div>
+      <label>Título:</label>
+      <input type="text" [(ngModel)]="titulo" name="titulo" required>
+    </div>
+
+    <div>
+      <label>Descrição:</label>
+      <textarea [(ngModel)]="descricao" name="descricao"></textarea>
+    </div>
+
+    <div>
+      <label>Prazo:</label>
+      <input type="date" [(ngModel)]="prazo" name="prazo">
+    </div>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <a routerLink="/lista">Ver Lista de Tarefas</a>
+</div>
